@@ -1,0 +1,396 @@
+nav {
+  width: 100%;
+  display: flex;
+  gap: 90px;
+}
+nav img {
+  margin-left: 40px;
+  padding-top: 24px;
+}
+nav a {
+  text-decoration: none;
+  color: rgba(33, 40, 50, 1);
+}
+.links {
+  margin-left: 120px;
+  padding-top: 40px;
+  display: flex;
+  font-family: "Nunito";
+  font-weight: bold;
+  gap: 50px;
+}
+.spn {
+  margin-left: 40xp;
+}
+.links span {
+  padding: 5px;
+  border: 1px solid rgba(33, 40, 50, 1);
+  padding-right: 15px;
+  padding-left: 15px;
+  border-radius: 2px;
+}
+.img {
+  width: 600px;
+  height: 630px;
+  background-image: url(Decore.png);
+  background-size: cover;
+}
+.hdr {
+  height: 700px;
+  margin-left: 620px;
+  margin-top: -90px;
+}
+.image img {
+  width: 550px;
+  margin-top: -770px;
+  margin-left: 550px;
+}
+.text-1 span {
+  font-weight: bold;
+  color: rgb(208, 6, 6);
+  font-size: 25px;
+}
+.text-1 {
+  margin-top: -500px;
+  margin-left: 70px;
+}
+.text-1 p {
+  color: rgb(119, 118, 118);
+  font-family: "Nunito";
+}
+.text-1 h1 {
+  font-size: 50px;
+}
+.text-1 button {
+  margin-top: 30px;
+  padding: 7px;
+  padding-right: 15px;
+  padding-left: 15px;
+  background-color: rgb(235, 114, 9);
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 2px;
+}
+.text-2 img {
+  margin-left: 130px;
+  margin-top: -60px;
+}
+header {
+  width: 100%;
+  height: 500px;
+  padding-top: 120px;
+}
+.txt span {
+  color: rgba(94, 98, 130, 1);
+  font-weight: bold;
+}
+.txt {
+  font-family: "Nunito";
+  text-align: center;
+}
+.txt h2 {
+  font-size: 40px;
+}
+.bloc {
+  display: flex;
+  gap: 120px;
+  font-family: "Nunito";
+  padding-top: 50px;
+  margin-left: 70px;
+}
+.bloc p {
+  color: rgb(136, 134, 134);
+}
+.bloc-2 {
+  border: 1px solid white;
+  background-color: rgb(255, 255, 255);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 8px 7px 8px rgb(217, 215, 215);
+  height: 260px;
+}
+.bloc-2 {
+  margin-top: -40px;
+}
+.bloc-2 h3 {
+  margin-top: -20px;
+}
+/* SECTION */
+section {
+  width: 100%;
+  height: 800px;
+  padding-top: 80px;
+}
+.card {
+  width: 300px;
+  background: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  margin-left: 70px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  font-family: sans-serif;
+}
+
+/* RASM TO‘LIQ BOXNI TO‘LDIRADI */
+.img-box {
+  height: 290px;
+  width: 490px;
+  overflow: hidden;
+}
+
+.img-box img {
+  width: 100%;
+  height: 100%;
+  margin-left: -80px;
+  object-fit: cover;
+}
+
+/* MATN QISMI */
+.info {
+  padding: 18px 20px 25px 20px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.row h3 {
+  margin: 0;
+  font-size: 17px;
+  color: #39445a;
+}
+
+.price {
+  font-weight: 600;
+  color: #5a5a7a;
+  font-size: 15px;
+}
+
+.trip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  color: #6b6b86;
+  font-size: 14px;
+}
+
+.icon {
+  font-size: 15px;
+}
+.cardd {
+  display: flex;
+  gap: -100px;
+}
+
+/* SECTION */
+
+/* MAIN */
+main {
+  width: 100%;
+  height: 500px;
+  display: flex;
+  font-family: "Nunito";
+}
+.boxx img {
+  width: 300px;
+}
+.boxx {
+  border: 1px solid rgb(243, 241, 241);
+  background-color: white;
+  padding: 20px;
+  border-radius: 20px;
+  margin-left: 300px;
+  height: 400px;
+  box-shadow: 10px 10px 10px rgb(191, 214, 237);
+}
+span {
+  display: flex;
+}
+span hr {
+  height: 15px;
+}
+.box {
+  margin-top: 30px;
+}
+.box img {
+  width: 40px;
+  gap: 60px;
+}
+.imag img {
+  width: 15px;
+}
+.imag {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.blooc {
+  margin-left: 70px;
+}
+.blc span {
+  margin-left: 70px;
+  margin-top: -30px;
+  font-weight: bold;
+  text-align: center;
+  color: rgba(94, 98, 130, 1);
+  font-family: "Nunito";
+}
+.blc p {
+  margin-left: 20px;
+  color: rgba(94, 98, 130, 1);
+  font-family: "Nunito";
+}
+.blooc h2 {
+  color: black;
+  font-size: 45px;
+}
+.blooc span {
+  color: rgba(94, 98, 130, 1);
+  font-family: "Nunito";
+  font-weight: bold;
+}
+.blooc {
+  margin-top: -150px;
+}
+.boxx {
+  margin-top: -100px;
+}
+/* MAIN */
+
+/* SECTION-2 */
+.section-2 {
+  width: 100%;
+  display: flex;
+  height: 300px;
+  gap: 300px;
+  font-family: "Nunito";
+}
+.bbox {
+  border: 1px solid rgb(240, 238, 238);
+  background-color: white;
+  width: 340px;
+  height: 200px;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 10px 10px 10px 10px rgb(207, 227, 238);
+}
+.bbox p {
+  color: rgba(94, 98, 130, 1);
+}
+.bbox span {
+  color: rgba(94, 98, 130, 1);
+  font-weight: bold;
+}
+.texx {
+  padding-left: 80px;
+}
+.texx h2 {
+  font-size: 55px;
+}
+.texx span {
+  color: rgba(94, 98, 130, 1);
+  font-weight: bold;
+}
+/* SECTION-2 */
+
+/* DIV */
+.header-2 {
+  width: 100%;
+  height: 200px;
+  font-family: "Nunito";
+  display: flex;
+  gap: 90px;
+}
+.grid {
+  display: flex;
+  gap: 60px;
+  margin-left: 90px;
+}
+.gr2 {
+  padding-top: 10px;
+}
+.gr3 {
+  margin-top: -10px;
+}
+.gr4 {
+  margin-top: 55px;
+}
+.gr5 {
+  margin-top: 60px;
+}
+
+/* DIV */
+
+/* MEIN-2 */
+.mein-2 {
+  width: 100%;
+  height: 460px;
+  font-family: "Nunito";
+}
+.bac {
+  background-image: url(bagg.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 1000px;
+  margin-left: 60px;
+  height: 340px;
+}
+.bac h2 {
+  color: rgba(94, 98, 130, 1);
+  text-align: center;
+  font-weight: bold;
+  font-size: 33px;
+  margin-top: 70px;
+  margin-left: 70px;
+}
+.emaill {
+  margin-left: 300px;
+  padding-top: 60px;
+}
+.emaill input {
+  background-color: white;
+  color: black;
+  padding: 14px;
+  border-radius: 10px;
+  padding-left: 90px;
+  padding-right: 90px;
+  border: none;
+}
+.emaill button {
+  background-color: rgba(255, 125, 104, 1);
+  padding: 15px;
+  border-radius: 10px;
+  border: none;
+  color: white;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+/* MEIN-2 */
+
+/* FOOTER */
+footer {
+  width: 100%;
+  height: 300px;
+  display: flex;
+  gap: 40px;
+  font-family: "Nunito";
+}
+footer div {
+  margin-left: 90px;
+}
+footer h3 {
+  font-size: 40px;
+  color: rgba(24, 30, 75, 1);
+}
+footer p {
+  color: rgba(94, 98, 130, 1);
+}
+footer h4 {
+  font-size: 30px;
+}
+/* FOOTER */
